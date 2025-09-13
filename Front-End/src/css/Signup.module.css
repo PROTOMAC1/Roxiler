@@ -1,0 +1,102 @@
+/* Container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 50vh;
+  padding: 40px 20px;
+  background: linear-gradient(180deg, #f9fafb 0%, #ffffff 100%);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Card */
+.card {
+  width: 600px;
+  max-width: 95%;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.1);
+  padding: 28px;
+  box-sizing: border-box;
+  border: 1px solid rgba(15,23,42,0.05);
+}
+
+/* Title */
+.title {
+  margin: 0 0 20px;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #0f172a;
+  text-align: center;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Input fields */
+.input, .select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  font-size: 0.95rem;
+  background: #fbfdff;
+  color: #0f172a;
+  transition: all 0.2s ease;
+}
+
+.input:focus, .select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* Labels */
+.label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 4px;
+  color: #1e293b;
+}
+
+/* Button */
+.button {
+  background: linear-gradient(90deg, #2563eb, #1e40af);
+  color: #ffffff;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.25);
+}
+
+/* Error / Message */
+.message {
+  margin-top: 12px;
+  min-height: 20px;
+  font-size: 0.95rem;
+  color: #dc2626;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .card {
+    padding: 20px;
+  }
+  .title {
+    font-size: 1.4rem;
+  }
+}
